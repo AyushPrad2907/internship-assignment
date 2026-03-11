@@ -2,7 +2,7 @@
 
 Hey! This is my submission for the KaroStartup internship assignment. I was asked to build a modern landing page for **Karo Pitch** — a platform where early-stage founders from across India can pitch their startups directly to investors and raise funding.
 
-🔗 **Live Preview:** _[your Netlify link here]_
+🔗 **Live Preview:** (https://karopitchlanding.netlify.app/)
 
 ---
 
